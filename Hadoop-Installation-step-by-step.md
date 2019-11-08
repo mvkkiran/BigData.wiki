@@ -219,6 +219,22 @@ Command: `./mr-jobhistory-daemon.sh start historyserver`
 
 _**(while running the above commands if any of them throw some warnings just ignore them as they are not going to stop any of the processes from running)**_
 
+**If you are getting any localhost ssh port connection refused kind of errors do the following things:**
+
+`sudo apt-get remove openssh-client openssh-server`
+
+and then reinstall
+
+`sudo apt-get install openssh-client openssh-server`
+
+and also change the core-site.xml file contents:
+
+`<value>hdfs://localhost:9000</value>`
+
+to
+
+`<value>hdfs://0.0.0.0:9000</value>`
+
 To check that all the Hadoop services are up and running, run the below command.
 
 Command: `jps`
