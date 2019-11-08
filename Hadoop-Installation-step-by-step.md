@@ -212,9 +212,13 @@ Command: `./start-all.sh`
 else you can start the processes one by one: (I prefer this so that you clearly know which one will throw errors or warnings)
 
 Command: `./hadoop-daemon.sh start namenode`
+
 Command: `./hadoop-daemon.sh start datanode`
+
 Command: `./yarn-daemon.sh start resourcemanager`
+
 Command: `./yarn-daemon.sh start nodemanager`
+
 Command: `./mr-jobhistory-daemon.sh start historyserver`
 
 _**(while running the above commands if any of them throw some warnings just ignore them as they are not going to stop any of the processes from running)**_
@@ -235,6 +239,7 @@ to
 
 `<value>hdfs://0.0.0.0:9000</value>`
 
+After spinning all the services successfully
 To check that all the Hadoop services are up and running, run the below command.
 
 Command: `jps`
