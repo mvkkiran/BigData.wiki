@@ -1,7 +1,7 @@
 # Welcome to the BigData
 
 OK.
-So what made me to write this here in GitHub, coz I found a alot of material on installation of single node hadoop cluster and guess what most of them wont work.
+So what made me to write this here in GitHub, coz I found a a lot of material about installation of single node Hadoop cluster and guess what! most of them won't work (at least for me).
 
 So I decided I will help people who are struggling like me to install a simple single node cluster.
 
